@@ -2,7 +2,7 @@
 # Portafolio profesional de Ciberseguridad
 
 **Einar De la Cruz**  
-**Ciberseguridad | Hacking Ético | Pentesting | Análisis de Vulnerabilidades**
+**Ciberseguridad | Hacking Ético | Pentesting | Análisis de Vulnerabilidades*
 
 Bienvenido a mi portafolio profesional de ciberseguridad.
 
