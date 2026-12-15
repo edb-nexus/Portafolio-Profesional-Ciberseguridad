@@ -68,7 +68,7 @@ Este portafolio tiene fines educativos y profesionales. No se publicará informa
 ## 📫 Contacto profesional
 
 - **LinkedIn:** [Perfil profesional](https://www.linkedin.com/in/einar-de-la-cruz-3ab579266)
-- **GitHub:** Próximamente se añadirá el enlace al perfil.
+- **GitHub:** https://github.com/edb-nexus/Portafolio-Profesional-Ciberseguridad.git
 
 ---
 
