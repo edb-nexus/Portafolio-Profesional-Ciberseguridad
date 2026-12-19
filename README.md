@@ -50,6 +50,7 @@ Los informes y evidencias publicados en este repositorio serán preparados para 
 - `04-Docencia-y-Formacion`
 - `05-Laboratorios-y-Practicas`
 - `06-Informes-Tecnicos`
+- `07-Certificados-y-Diplomas
 
 ## 🏢 EDB-NEXUS
 
