@@ -1,1 +1,2 @@
+"Estas credenciales validan mis conocimientos en la protección de infraestructuras de red y comunicaciones. Combinan el diseño de arquitecturas modernas bajo el modelo Zero Trust (ITLA) y el resguardo de la confidencialidad mediante Criptografía (INTEC), con el dominio técnico de protocolos de red y auditoría de seguridad inalámbrica Wi-Fi (HackerMentor) para identificar y mitigar vectores de ataque en la capa de red."
 
