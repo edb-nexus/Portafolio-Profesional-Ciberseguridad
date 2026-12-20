@@ -9,7 +9,7 @@
 
 ## 🎯 Objetivo
 
-Explotar un servidor Windows con Jenkins expuesto en el puerto 8080, obtener acceso inicial mediante credenciales por defecto y escalar privilegios hasta `alfred\bruce`.
+Explotar un Servidor Windows con Jenkins expuesto en el puerto 8080, obtener acceso inicial mediante credenciales por defecto y escalar privilegios hasta `alfred\bruce`.
 
 ## 🧰 Herramientas
 
