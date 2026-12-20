@@ -23,7 +23,7 @@
 |---|---|---|---|---|---|
 | [Alfred](./TryHackMe-Alfred/) | TryHackMe | Windows / CI/CD | Jenkins credenciales por defecto → RCE vía Build Step → Meterpreter | `MQ-HM-ALFRED` | ✅ Completado |
 | [Blue](./TryHackMe-Blue/) | TryHackMe | Windows / SMB | MS17-010 EternalBlue → SYSTEM → hashdump → cracking NTLM | `MQ-HM-BLUE` | ✅ Completado |
-| [Nebula](./TryHackMe-Nebula/) | Exploit Exercises | Linux / Escalada local | SUID, `$PATH` hijacking, cron, permisos débiles, PCAP, cracking | `MQ-HM-NEBULA` | 🟡 En progreso |
+| [Nebula](./TryHackMe-Nebula/) | Exploit Exercises | Linux / Escalada local | SUID, `$PATH` hijacking, cron, permisos débiles, PCAP, cracking | `MQ-HM-NEBULA` | ✅ Completado |
 | [Game Zone](./TryHackMe-GameZone/) | TryHackMe | Linux / Web | SQL Injection → cracking SHA-256 → túnel SSH → Webmin 1.580 | `MQ-HM-GAMEZONE` | ✅ Completado |
 | [Steel Mountain](./TryHackMe-SteelMountain/) | TryHackMe | Windows / HFS | CVE-2014-6287 (HFS 2.3) → PowerUp → abuso de servicio → SYSTEM | `MQ-HM-STEELMOUNTAIN` | ✅ Completado |
 | [Vulnversity (University)](./TryHackMe-Vulnversity/) | TryHackMe | Linux / Web | Bypass de extensión de archivo → reverse shell → SUID `systemctl` | `MQ-HM-VULNUNI` | ✅ Completado |
