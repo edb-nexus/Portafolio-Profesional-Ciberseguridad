@@ -1,0 +1,18 @@
+# Entorno virtual
+.venv/
+
+# Archivos Python
+__pycache__/
+*.py[cod]
+
+# Cache de CISA KEV
+data/kev_cache.csv
+data/*.tmp
+
+# Resultados de pruebas locales
+reports/*.csv
+reports/*.json
+
+# Archivos temporales
+*.bak
+*.swp
